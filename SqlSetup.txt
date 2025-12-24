@@ -1,0 +1,181 @@
+1) what is SQL:- 
+
+structured query language  is used to store,read,update, delete. 
+data stored in relational databases
+
+SQL is not databse 
+MySQL/PostgreSQL/oracle are databses that understand SQL 
+
+Relations database - what daoes it mean?
+
+a relational data base stores data in tables connect via relationships 
+
+eg:-
+
+instead of one big JSON 
+
+{
+"user":{
+"name":"suhai",
+"order:[...]
+}
+}
+
+2) SQL does:-
+
+one table for users 
+one table for orders 
+linked using keys 
+
+
+this avoids duplication inconsistency messy updates 
+
+CORE BUILDING BLOCKS 
+
+database;- 
+
+tope level container 
+
+server 
+ database 
+      table 
+           rows 
+              columns
+
+mongoDB equivalent 
+
+cluster->databse>collection->documents->fields 
+
+
+3) table:- 
+
+a table is 
+
+1) like an excel sheet 
+2) has fixed columns 
+3) each row follows same structure 
+
+id    name       email 
+
+
+4)Row:- 
+
+1) one completer data entry 
+2) one real world entity 
+mongodb document 
+
+5) Column:- 
+
+1) defines what type of data 
+2) has data type 
+3) das constraints 
+
+
+6) Data types ():- 
+
+type       meaning 
+
+INT         number 
+VARCHAR     long text 
+TEXT        true/false 
+BOOLEAN      date only 
+TIMESTAMP    date+time 
+DECIMAL      money/precision 
+ENUM         fixed values 
+
+
+7) KEYS (very important)
+
+PRIMARY key:-= 
+
+uniquely identifies a row 
+cannot be null 
+cannot repear 
+
+id INT_PRIMARY_KEY 
+
+mongoDB equ = _id
+
+
+8) FOREIGN KEY
+
+connects two tables 
+enforceses relationship
+
+eg:- orders.user_id-> users.ud 	
+
+9) Relationsships types 
+
+1) one to one  (user.id-> profile.user_id)
+2) one to many (users.id- orders.user_id)
+3) many to many (student_id, course_id)
+
+10) Acid properties 
+
+automicity= all or noting 
+consistency= rules always valid 
+islolation= transaction don't clash 
+durability= data never lost 
+
+
+11) transactions theory 
+
+a transaction= multiple steps treated as one unit 
+
+eg- step-1 deduct money 
+    step-2 add order 
+
+
+if step 2 faild-> step 1 is undone 
+
+12) Normalization:- 
+
+1) avoid duplication 
+2) avoid anomalies 
+
+good design users and orders 
+
+
+
+13) SQL vs MONGODB
+
+Use Case	Best
+Payments	SQL
+Inventory	SQL
+Banking	SQL
+Logs	MongoDB
+Analytics	MongoDB
+Flexible schemas	MongoDB
+
+
+14) SQL architecture 
+
+Client (Express / App)
+   ↓ SQL Query
+Query Parser
+   ↓
+Optimizer
+   ↓
+Execution Engine
+   ↓
+Storage Engine
+
+15) Important SQL
+
+Term	Meaning
+Schema	Structure of tables
+Index	Faster search
+View	Virtual table
+Stored Procedure	Saved logic
+Trigger	Auto actions
+Migration	Schema changes
+
+
+16) popular SQL databses 
+
+
+MySOL         most common, fast, simple 
+PostgreSQL     advanced, enterprise, json support 
+SQLlite         local/ testing 
+MariaDB         MySQL alternative 
+

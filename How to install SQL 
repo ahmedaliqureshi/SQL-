@@ -1,0 +1,47 @@
+How to install the SQL 
+
+1) set up:- 
+
+sudo apt update 
+sudo apt install MySQL-server 
+
+mysql --version 
+
+2) login :- 
+
+sudo mysql 
+
+create user = CREATE USER 'ahmed'@'localhost' IDENTIFIED BY 'ahmed'; 
+GRANT ALL PRIVILEGES ON *.* to 'ahmed'@'localhost';
+FLUSH PRIVILEGES;
+
+3) to exit:- 
+
+ctrl+D
+
+4) to show databse:- 
+
+show all the databases 
+
+command= SHOW DATABASE;
+
+5) enter in the database:- 
+
+command= USE DATABASE name 
+
+6) to check database:- 
+
+command= SELECT DATABASE(); (shows in which db one is)
+
+7) to delete DATABSE:- 
+
+command= DROP DATABASE name 
+
+8) to create database:-
+
+commands=  CREATE DATABASE name; 
+
+9) to insert value:- 
+
+command= INSERT INTO dbname VLAUES (parameter);
+

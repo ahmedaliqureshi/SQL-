@@ -1,0 +1,9 @@
+MOGODB                                 SQL 
+
+DB                                     DB 
+collection                             tables 
+document                               row  
+filed                                  column 
+_id                                  primary key 
+schema-less                           schema-based 
+$lookup                               JOIN 
